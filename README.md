@@ -1,6 +1,7 @@
 ## Hi there 👋
 # 💫 About Me:
-i am currently working on the ML /AI engineering with also quantum ML <br>i studying the research area and algorithims and honers student 
+I am currently working on the ML /AI engineering wit quantum ML <br>I am studying the research on algorithims <br> Indepth going is my intransic property
+
 
 
 ## 🌐 Socials:
